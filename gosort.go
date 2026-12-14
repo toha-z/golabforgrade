@@ -26,10 +26,21 @@ func ChunkCount(n int) int {
 // SplitChunks splits nums into exactly k chunks, keeping the original order.
 // Chunk sizes differ by at most 1, and the larger chunks come first.  (grade 5)
 func SplitChunks(nums []int, k int) [][]int {
-	// TODO
-	return nil
-}
+	chunks := make([][]int, k)
+	base := len(nums) / k
+	rem := len(nums) % k
 
+	start := 0
+	for i := 0; i < k; i++ {
+		size := base
+		if i < rem {
+			size++
+		}
+		chunks[i] = nums[start : start+size]
+		start += size
+	}
+	return chunks
+}
 // MergeTwo merges two sorted slices into one new sorted slice.        (grade 6)
 func MergeTwo(a, b []int) []int {
 	// TODO
