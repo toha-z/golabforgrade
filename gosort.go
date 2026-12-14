@@ -1,5 +1,5 @@
 // Tamerlan Hajibabayev 251ADB058
-// Resources used: A Tour of Go (go.dev/tour), Go standard library documentation (pkg.go.dev)
+// Resources used: A Tour of Go (go.dev/tour), Go standard library documentation (pkg.go.dev), gemini neon https://share.gemini.google/1ra56dMccgpm
 
 package main
 
@@ -29,6 +29,7 @@ func ChunkCount(n int) int {
 	}
 	return int(math.Ceil(math.Sqrt(float64(n))))
 }
+
 // SplitChunks splits nums into exactly k chunks, keeping the original order.
 // Chunk sizes differ by at most 1, and the larger chunks come first.  (grade 5)
 func SplitChunks(nums []int, k int) [][]int {
@@ -47,6 +48,7 @@ func SplitChunks(nums []int, k int) [][]int {
 	}
 	return chunks
 }
+
 // MergeTwo merges two sorted slices into one new sorted slice.        (grade 6)
 func MergeTwo(a, b []int) []int {
 	res := make([]int, 0, len(a)+len(b))
